@@ -1,0 +1,15 @@
+[Unit]
+Description=Job Hunter Service
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/job_hunter_pi_multi
+Environment="PATH=/home/pi/job_hunter_pi_multi/venv/bin:/usr/bin"
+ExecStart=/home/pi/job_hunter_pi_multi/venv/bin/python /home/pi/job_hunter_pi_multi/main.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

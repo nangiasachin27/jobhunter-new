@@ -1,0 +1,29 @@
+email:
+  enabled: true
+  address: "your.email@gmail.com"
+  app_password: "PUT_YOUR_APP_PASSWORD_HERE"
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+
+search:
+  keywords:
+    - "Selenium"
+    - "Automation"
+    - "QA Lead"
+  location: "All-Australia"
+  portals:
+    - "seek"
+  max_pages_per_keyword: 1
+
+schedule:
+  enabled: true
+  interval_minutes: 60
+
+resume:
+  path: "resumes/resume.txt"
+
+storage:
+  sqlite_db: "storage/jobs.db"
+
+matcher:
+  threshold: 0.6

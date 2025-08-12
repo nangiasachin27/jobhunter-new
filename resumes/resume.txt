@@ -1,0 +1,1 @@
+Paste your plain-text resume here (or update config.yaml to point to a different file).
